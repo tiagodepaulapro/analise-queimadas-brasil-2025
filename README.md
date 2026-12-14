@@ -77,6 +77,30 @@ exploratório do projeto e sem estabelecer relações de causa e efeito.
 O roteiro e o planejamento visual desenvolvidos nesta etapa servirão de base
 para a produção da apresentação final em vídeo.
 
+## Etapa A4 — Consolidação e Apresentação Final
+
+Na etapa final, o projeto foi consolidado por meio do documento final e da apresentação gravada.
+
+A apresentação reúne os principais elementos desenvolvidos ao longo do Projeto Aplicado I, incluindo o problema de estudo, os dados utilizados, a preparação da base, a Análise Exploratória de Dados, os principais resultados e o Data Storytelling.
+
+Entre os principais resultados apresentados estão:
+
+- concentração de aproximadamente 64,93% dos registros entre agosto e outubro;
+- setembro como o mês com maior quantidade de registros, com 833.039 ocorrências;
+- maior participação do Cerrado, com 51,49% dos registros;
+- Amazônia com 28,15%;
+- Maranhão como o estado com maior quantidade de registros;
+- Colniza, no Mato Grosso, como o município com maior quantidade de registros;
+- associação temporal entre a concentração dos registros e alterações observadas nas variáveis de dias sem chuva, precipitação e risco de fogo.
+
+Os resultados são interpretados dentro do caráter exploratório do estudo, sem estabelecer relações de causa e efeito.
+
+## Apresentação final
+
+A apresentação final do Projeto Aplicado I está disponível no YouTube:
+
+https://youtu.be/8G8MZ5AaycE
+
 ## Estrutura do projeto
 
 ```text
